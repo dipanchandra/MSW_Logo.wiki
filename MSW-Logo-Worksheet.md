@@ -681,3 +681,82 @@ END
 - **Octagon**: `REPEAT 8 [FD 100 RT 45]`
 
 These procedures will draw a hexagon, a circle, and an octagon using the basic `FD` (forward) and `RT` (right turn) commands in Logo. You can modify the size of each shape by adjusting the values of the distance (`FD`) or the number of repetitions.
+
+
+
+***
+### 5. **What is the shape of the LOGO Turtle?**
+
+The default **LOGO Turtle** is usually represented as a **triangle** or a **small arrowhead** shape, pointing in the direction the turtle is currently facing. It is the cursor that draws the lines on the screen. However, the turtle's shape can be changed using the `SETHEADING` or `TURTLE` command, and you can also hide the turtle using `HIDETURTLE` (`HT`) to just see the lines being drawn.
+
+### 6. **Where do we enter the LOGO commands or the Primitives?**
+
+In **MSW Logo**, you enter commands and primitives in the **Command Center** or the **Input Area**. The Command Center is where you can type and execute individual commands or call procedures (primitives) that you've defined. 
+
+- You can also define **procedures** (or **primitives**) in the input area by typing a block of code and then running it.
+- Once a procedure is defined, you can call it in the Command Center by typing its name.
+
+### 7. **Write the full form of:**
+
+#### a) **CS**
+**CS** stands for **ClearScreen**. It clears the drawing on the screen and places the turtle at the center of the screen.
+
+```logo
+CS  ; Clears the screen and resets the turtle's position
+```
+
+#### b) **FD**
+**FD** stands for **Forward**. It moves the turtle forward by a specified number of steps or pixels.
+
+```logo
+FD 100  ; Move the turtle forward by 100 units
+```
+
+#### c) **BK**
+**BK** stands for **Backward**. It moves the turtle backward by a specified number of steps or pixels.
+
+```logo
+BK 100  ; Move the turtle backward by 100 units
+```
+
+#### d) **ST**
+**ST** stands for **ShowTurtle**. It makes the turtle reappear after it has been hidden using `HT`.
+
+```logo
+ST  ; Show the turtle (make it visible again)
+```
+
+#### e) **HT**
+**HT** stands for **HideTurtle**. It hides the turtle so that only the drawings are visible.
+
+```logo
+HT  ; Hide the turtle
+```
+
+#### f) **LT**
+**LT** stands for **LeftTurn**. It turns the turtle to the left by a specified number of degrees.
+
+```logo
+LT 90  ; Turn the turtle left by 90 degrees
+```
+
+#### g) **RT**
+**RT** stands for **RightTurn**. It turns the turtle to the right by a specified number of degrees.
+
+```logo
+RT 90  ; Turn the turtle right by 90 degrees
+```
+
+---
+
+### Summary of Full Forms:
+
+- **CS**: ClearScreen
+- **FD**: Forward
+- **BK**: Backward
+- **ST**: ShowTurtle
+- **HT**: HideTurtle
+- **LT**: LeftTurn
+- **RT**: RightTurn
+
+These commands allow you to control the turtle's movement, visibility, and actions within the MSW Logo environment.
