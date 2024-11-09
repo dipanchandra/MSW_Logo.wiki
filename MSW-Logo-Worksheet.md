@@ -13,14 +13,15 @@ Here's how you can write a MSW Logo program that uses the REPEAT primitive to ma
 
 ` `
 `TO pattern`
+` `
   `REPEAT 36 [  ; Repeat the following 36 times (360 degrees / 10 degrees)`
-
+` `
     `CIRCLE 50  ; Draw a circle with radius 50`
-
+` `
     `RT 10      ; Turn right by 10 degrees to create a circular pattern`
-
+` `
   `]`
-
+` `
 `END`
 ` `
 
