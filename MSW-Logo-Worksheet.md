@@ -39,6 +39,8 @@ RT 10: After drawing each circle, it rotates the turtle by 10 degrees to the rig
 To run the pattern, type pattern in the command line of MSW Logo, and you will see a pattern of 36 circles arranged in a circular design.
 
 
+***
+
 
 **b.) To make patterns with rectangle**
 
@@ -143,6 +145,8 @@ END
 
 ---
 
+***
+## c.) To make patterns with Hexagon
 
 3.) To create patterns with hexagons in MSW Logo, you can use the `REPEAT` primitive to draw a hexagon and then repeat it in a specific arrangement, such as in a circular or grid pattern.
 
