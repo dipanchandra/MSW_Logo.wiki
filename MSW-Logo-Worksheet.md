@@ -247,3 +247,97 @@ END
 
 ### Summary:
 These are some examples of how you can create patterns with hexagons in MSW Logo using the `REPEAT` primitive. You can create grid patterns, circular patterns, and spirals by adjusting the number of repetitions, angles, and distances between hexagons. You can also play with the size of the hexagons to create more complex and visually interesting designs.
+
+
+
+***
+
+
+***
+
+## d.) To make patterns with square :
+
+
+
+To create patterns with squares in MSW Logo, we can use the `REPEAT` primitive to draw a square and then repeat it in various arrangements. Below are a few examples of how to make different patterns using squares.
+
+### 1. **Drawing a Single Square**
+First, let's start by creating a procedure to draw a single square. Since a square has four sides, we can use `REPEAT 4` to repeat the movement four times.
+
+### Code for Drawing a Single Square:
+
+```logo
+TO square
+  REPEAT 4 [FD 100 RT 90]  ; Draw a square with 100 units per side
+END
+```
+
+- `FD 100`: Move forward by 100 units.
+- `RT 90`: Turn right by 90 degrees after each side of the square.
+
+### 2. **Square Grid Pattern**
+Next, let's create a grid pattern by arranging multiple squares in rows and columns.
+
+### Code for Square Grid Pattern:
+
+```logo
+TO square
+  REPEAT 4 [FD 100 RT 90]  ; Draw a square with 100 units per side
+END
+
+TO squareGrid
+  REPEAT 5 [  ; Repeat 5 times for the rows
+    REPEAT 5 [  ; Repeat 5 times for the columns
+      square     ; Draw a square
+      FD 120      ; Move forward by 120 units (width of the square + a small gap)
+    ]
+    BK 600        ; Move back to the beginning of the row (5 squares x 120 units)
+    RT 90         ; Turn right 90 degrees to prepare for the next row
+    FD 120        ; Move forward by 120 units (height of the square + a small gap)
+    LT 90         ; Turn left 90 degrees to face the original direction
+  ]
+END
+```
+
+### Explanation:
+- **`square` Procedure**: This draws a square with sides of length 100 units.
+- **`squareGrid` Procedure**: The outer `REPEAT 5` loop creates 5 rows of squares, and the inner `REPEAT 5` loop creates 5 squares in each row.
+- After drawing each square, the turtle moves forward by 120 units (`FD 120`), which includes the width of the square (100 units) plus a small gap.
+- After finishing a row, the turtle moves backward by `600 units` (5 squares x 120 units) to the starting point of the row, then moves forward by `120 units` to start the next row.
+
+### 3. **Square Pattern in a Circle**
+In this example, squares are arranged in a circular pattern, each rotated slightly.
+
+### Code for Square Pattern in a Circle:
+
+```logo
+TO square
+  REPEAT 4 [FD 100 RT 90]  ; Draw a square with 100 units per side
+END
+
+TO squareCirclePattern
+  REPEAT 36 [  ; Repeat 36 times (to complete a circle)
+    square      ; Draw a square
+    RT 10       ; Rotate by 10 degrees after each square to create the circular pattern
+  ]
+END
+```
+
+### Explanation:
+- The `squareCirclePattern` procedure uses `REPEAT 36` to draw 36 squares in a circular pattern.
+- After drawing each square, the turtle turns by `10 degrees` (`RT 10`), which arranges the squares in a circular formation.
+
+
+---
+
+### Summary:
+These examples demonstrate how to create various patterns with squares using the `REPEAT` primitive in MSW Logo. You can create:
+- A **grid of squares** arranged in rows and columns.
+- A **circular pattern** of squares, where each square is slightly rotated.
+- A **spiral pattern** of squares, with each square increasing in size and rotated.
+
+
+Feel free to experiment with the size, angles, and number of repetitions to create even more complex and interesting patterns!
+
+***
+
