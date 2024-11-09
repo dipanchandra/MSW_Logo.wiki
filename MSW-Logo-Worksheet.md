@@ -437,3 +437,177 @@ To change the **flood color** (the color used when filling shapes), you can use 
 You can use these primitives to customize the appearance of your drawings and patterns in MSW Logo!
 
 
+***
+
+***
+
+***
+
+***
+## Q.3. Which primitive is used to
+
+### a.) exit from LOGO
+### b.) clear the graphics on the screen
+### c.) to make the Turtle turn left
+### d.) to make the turtle move 200 pixels
+### e.) to make the Turtle disappear
+### f.) to make the Turtle reappear
+### g.) To move the Turtle backwards 200 pixels
+### h.) to turn 90 degree
+### i.) to turn the Turtle 180 degrees
+
+In MSW Logo, there are specific primitives for each of the tasks you've mentioned. Below is the list of the appropriate primitives for each action:
+
+---
+
+### a) **Exit from LOGO**
+To **exit** from Logo (close the Logo environment), you can use the `QUIT` command.
+
+- **Primitive**: `QUIT`
+
+```logo
+QUIT
+```
+
+---
+
+### b) **Clear the graphics on the screen**
+To **clear the screen** (remove all drawings), use the `CLEARSCREEN` or `CS` command.
+
+- **Primitive**: `CLEARSCREEN` or `CS`
+
+```logo
+CLEARSCREEN
+```
+
+or
+
+```logo
+CS
+```
+
+---
+
+### c) **Make the Turtle turn left**
+To **turn the turtle left**, use the `LT` command (left turn).
+
+- **Primitive**: `LT <angle>`
+
+```logo
+LT 90  ; Turn the turtle 90 degrees to the left
+```
+
+---
+
+### d) **Make the Turtle move 200 pixels**
+To **move the turtle forward** by a specified number of pixels, use the `FD` (forward) command.
+
+- **Primitive**: `FD <distance>`
+
+```logo
+FD 200  ; Move the turtle 200 pixels forward
+```
+
+---
+
+### e) **Make the Turtle disappear**
+To **make the turtle disappear**, use the `HIDETURTLE` command.
+
+- **Primitive**: `HIDETURTLE` or `HT`
+
+```logo
+HIDETURTLE
+```
+
+or
+
+```logo
+HT
+```
+
+---
+
+### f) **Make the Turtle reappear**
+To **make the turtle reappear**, use the `SHOWTURTLE` command.
+
+- **Primitive**: `SHOWTURTLE` or `ST`
+
+```logo
+SHOWTURTLE
+```
+
+or
+
+```logo
+ST
+```
+
+---
+
+### g) **Move the Turtle backwards 200 pixels**
+To **move the turtle backwards**, use the `BK` (backward) command.
+
+- **Primitive**: `BK <distance>`
+
+```logo
+BK 200  ; Move the turtle 200 pixels backward
+```
+
+---
+
+### h) **Turn 90 degrees**
+To **turn the turtle 90 degrees**, use the `RT` (right turn) or `LT` (left turn) command with 90 degrees.
+
+- **Primitive**: `RT 90` or `LT 90`
+
+```logo
+RT 90  ; Turn the turtle 90 degrees to the right
+```
+
+or
+
+```logo
+LT 90  ; Turn the turtle 90 degrees to the left
+```
+
+---
+
+### i) **Turn the Turtle 180 degrees**
+To **turn the turtle 180 degrees**, you can use the `RT` or `LT` command with 180 degrees.
+
+- **Primitive**: `RT 180` or `LT 180`
+
+```logo
+RT 180  ; Turn the turtle 180 degrees to the right
+```
+
+or
+
+```logo
+LT 180  ; Turn the turtle 180 degrees to the left
+```
+
+---
+
+### Summary of Primitives:
+
+- **`QUIT`**: Exit Logo.
+- **`CLEARSCREEN` or `CS`**: Clear the screen.
+- **`LT <angle>`**: Turn the turtle left by the specified angle.
+- **`FD <distance>`**: Move the turtle forward by the specified distance (pixels).
+- **`HIDETURTLE` or `HT`**: Make the turtle disappear.
+- **`SHOWTURTLE` or `ST`**: Make the turtle reappear.
+- **`BK <distance>`**: Move the turtle backward by the specified distance (pixels).
+- **`RT <angle>` or `LT <angle>`**: Turn the turtle right or left by the specified angle.
+  
+These are the basic commands used to control the turtle and the graphics in MSW Logo!
+
+
+
+***
+
+***
+
+***
+
+***
