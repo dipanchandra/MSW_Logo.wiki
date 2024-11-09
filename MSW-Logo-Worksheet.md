@@ -611,3 +611,73 @@ These are the basic commands used to control the turtle and the graphics in MSW 
 ***
 
 ***
+
+## Q.4. Write the LOGO Primitive to make
+### a. Hexagon
+### b. Circle
+### c. Octagon
+
+To create shapes like a **Hexagon**, **Circle**, and **Octagon** in MSW Logo, you can use the `REPEAT` primitive to repeat a sequence of movements and turns that form each shape. Below are the LOGO primitives to draw each of these shapes:
+
+---
+
+### a) **Hexagon**
+A **Hexagon** has 6 sides, and each interior angle is 120 degrees. To draw a hexagon, we repeat the forward movement and right turns 6 times.
+
+#### LOGO Primitive to Draw a Hexagon:
+```logo
+TO hexagon
+  REPEAT 6 [FD 100 RT 60]  ; Draw a hexagon with side length 100 units
+END
+```
+
+- **Explanation**:
+  - `FD 100`: Move forward by 100 units (length of each side of the hexagon).
+  - `RT 60`: Turn right by 60 degrees after each side (because the interior angles of a hexagon are 120 degrees, so the turtle turns 60 degrees to create the shape).
+
+---
+
+### b) **Circle**
+A **Circle** in Logo can be approximated by repeating small movements in a circular arc. Typically, you can use a high number of repetitions to get a smooth circle.
+
+#### LOGO Primitive to Draw a Circle:
+```logo
+TO circle :radius
+  REPEAT 360 [FD :radius RT 1]  ; Repeat 360 times for a smooth circle
+END
+```
+
+- **Explanation**:
+  - `FD :radius`: Move forward by the specified radius (which determines the size of the circle).
+  - `RT 1`: Turn right by 1 degree after each step. This creates a smooth curve as the turtle moves forward 360 times (completing a full circle).
+
+- If you want to use a specific radius, like `50`, you can call the procedure like this:
+  ```logo
+  circle 50  ; Draw a circle with a radius of 50 units
+  ```
+
+---
+
+### c) **Octagon**
+An **Octagon** has 8 sides, and each interior angle is 135 degrees. To draw an octagon, we repeat the forward movement and right turns 8 times.
+
+#### LOGO Primitive to Draw an Octagon:
+```logo
+TO octagon
+  REPEAT 8 [FD 100 RT 45]  ; Draw an octagon with side length 100 units
+END
+```
+
+- **Explanation**:
+  - `FD 100`: Move forward by 100 units (length of each side of the octagon).
+  - `RT 45`: Turn right by 45 degrees after each side (because the interior angles of an octagon are 135 degrees, so the turtle turns 45 degrees to create the shape).
+
+---
+
+### Summary of Primitives:
+
+- **Hexagon**: `REPEAT 6 [FD 100 RT 60]`
+- **Circle**: `REPEAT 360 [FD :radius RT 1]`
+- **Octagon**: `REPEAT 8 [FD 100 RT 45]`
+
+These procedures will draw a hexagon, a circle, and an octagon using the basic `FD` (forward) and `RT` (right turn) commands in Logo. You can modify the size of each shape by adjusting the values of the distance (`FD`) or the number of repetitions.
