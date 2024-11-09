@@ -341,3 +341,99 @@ Feel free to experiment with the size, angles, and number of repetitions to crea
 
 ***
 
+
+## Q. 2 Write the LOGO primitive to change :
+
+## a.) The Pen Color
+## b.) Screen Color
+## c.) Pen Size
+## d.) Flood Color 
+
+In MSW Logo, you can change the pen color, screen color, pen size, and flood color using specific primitives. Here's how to use them:
+
+### a) **Change the Pen Color**
+To change the **pen color**, you can use the `SETPENCOLOR` primitive. You can specify the color by its name or using an RGB value.
+
+- **Syntax**: 
+  ```logo
+  SETPENCOLOR <color>
+  ```
+
+- **Example**: To set the pen color to **red**:
+  ```logo
+  SETPENCOLOR "red
+  ```
+
+  Or, to use RGB values (e.g., setting the color to a shade of blue):
+  ```logo
+  SETPENCOLOR [0 0 255]  ; RGB values for blue
+  ```
+
+- **Common Colors**: You can use names like `"red"`, `"blue"`, `"green"`, `"yellow"`, `"black"`, etc., or RGB values in the format `[R G B]`, where R, G, and B are integers between 0 and 255.
+
+### b) **Change the Screen Color**
+To change the **background color** (screen color), you can use the `SETSCREENCOLOR` primitive.
+
+- **Syntax**: 
+  ```logo
+  SETSCREENCOLOR <color>
+  ```
+
+- **Example**: To set the screen color (background) to **light blue**:
+  ```logo
+  SETSCREENCOLOR "lightblue
+  ```
+
+  Or, using RGB values:
+  ```logo
+  SETSCREENCOLOR [173 216 230]  ; RGB values for light blue
+  ```
+
+### c) **Change the Pen Size**
+To change the **pen size** (the width of the lines the turtle draws), you can use the `PENSIZE` primitive.
+
+- **Syntax**: 
+  ```logo
+  PENSIZE <size>
+  ```
+
+- **Example**: To set the pen size to 5 (a thicker line):
+  ```logo
+  PENSIZE 5
+  ```
+
+  Or, to set it to a very thin line:
+  ```logo
+  PENSIZE 1
+  ```
+
+### d) **Change the Flood Color**
+To change the **flood color** (the color used when filling shapes), you can use the `SETFLOODCOLOR` primitive.
+
+- **Syntax**: 
+  ```logo
+  SETFLOODCOLOR <color>
+  ```
+
+- **Example**: To set the flood color to **green**:
+  ```logo
+  SETFLOODCOLOR "green
+  ```
+
+  Or, using RGB values:
+  ```logo
+  SETFLOODCOLOR [0 255 0]  ; RGB values for green
+  ```
+
+---
+
+### Summary of the Primitives:
+
+- **`SETPENCOLOR <color>`**: Changes the pen color (line color).
+- **`SETSCREENCOLOR <color>`**: Changes the screen (background) color.
+- **`PENSIZE <size>`**: Changes the pen size (line thickness).
+- **`SETFLOODCOLOR <color>`**: Changes the flood color (color used for filling shapes).
+
+You can use these primitives to customize the appearance of your drawings and patterns in MSW Logo!
+
+
