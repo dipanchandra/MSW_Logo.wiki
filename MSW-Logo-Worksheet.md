@@ -141,5 +141,103 @@ END
 
 ---
 
+
+3.) To create patterns with hexagons in MSW Logo, you can use the `REPEAT` primitive to draw a hexagon and then repeat it in a specific arrangement, such as in a circular or grid pattern.
+
+### 1. **Single Hexagon**
+Let's start by creating a procedure to draw a single hexagon. Since a hexagon has six sides, we can use `REPEAT 6` to repeat the movement six times.
+
+### Code for Drawing a Single Hexagon:
+
+```logo
+TO hexagon
+  REPEAT 6 [FD 100 RT 60]  ; Repeat 6 times: move forward 100 units and turn right by 60 degrees
+END
+```
+
+- `FD 100`: Move forward by 100 units.
+- `RT 60`: Turn right by 60 degrees after each side. This ensures that each interior angle of the hexagon is 120 degrees (since the turtle is turning by 60 degrees at each corner).
+
+### 2. **Hexagonal Grid Pattern**
+Now, we can use the `REPEAT` primitive to draw multiple hexagons in a grid pattern. To do this, we need to move the turtle in both the x and y directions, ensuring the hexagons are aligned in a regular grid.
+
+### Code for Hexagonal Grid Pattern:
+
+```logo
+TO hexagon
+  REPEAT 6 [FD 100 RT 60]  ; Draw a hexagon with 6 sides of length 100
+END
+
+TO hexagonalGrid
+  REPEAT 5 [  ; Repeat 5 times for the rows
+    REPEAT 5 [  ; Repeat 5 times for the columns
+      hexagon     ; Draw a hexagon
+      FD 200      ; Move forward by 200 units to the next hexagon (horizontal distance between centers)
+    ]
+    BK 1000       ; Move back to the beginning of the row (5 hexagons x 200 units)
+    RT 90         ; Turn right 90 degrees to prepare for the next row
+    FD 173        ; Move forward by 173 units (vertical distance between rows)
+    LT 90         ; Turn left 90 degrees to face the original direction
+  ]
+END
+```
+
+### Explanation:
+- **`hexagon` Procedure**: Draws a single hexagon.
+- **`hexagonalGrid` Procedure**: Uses two nested `REPEAT` loops to create a grid of hexagons.
+  - The outer `REPEAT 5` loop creates 5 rows of hexagons.
+  - The inner `REPEAT 5` loop creates 5 hexagons in each row.
+  - After each hexagon, the turtle moves forward by `200 units` (this is the horizontal distance between the centers of adjacent hexagons).
+  - After finishing a row, the turtle moves back (`BK 1000`) to the starting position of the row, then moves forward by `173 units` (vertical distance between rows). The vertical spacing comes from the geometry of the hexagon.
+
+### 3. **Hexagonal Pattern in a Circle**
+Now, let's create a pattern where hexagons are arranged in a circular pattern.
+
+### Code for Hexagonal Pattern in a Circle:
+
+```logo
+TO hexagon
+  REPEAT 6 [FD 100 RT 60]  ; Draw a hexagon
+END
+
+TO hexagonalCirclePattern
+  REPEAT 36 [  ; Repeat 36 times to make a full circle
+    hexagon     ; Draw a hexagon
+    RT 10       ; Rotate by 10 degrees after each hexagon to form a circular pattern
+  ]
+END
+```
+
+### Explanation:
+- The `hexagonalCirclePattern` procedure uses `REPEAT 36` to draw 36 hexagons.
+- After drawing each hexagon, the turtle turns by `10 degrees` (`RT 10`), which makes the hexagons rotate slightly and form a circular arrangement.
+
+### 4. **Spiral Pattern of Hexagons**
+You can also create a spiral pattern by gradually increasing the size of the hexagons and rotating after each one.
+
+### Code for Spiral Pattern of Hexagons:
+
+```logo
+TO hexagon :size
+  REPEAT 6 [FD :size RT 60]  ; Draw a hexagon with the given size
+END
+
+TO hexagonalSpiral
+  REPEAT 36 [  ; Repeat 36 times to make the spiral
+    hexagon 100  ; Draw a hexagon with an initial size of 100
+    RT 10        ; Rotate by 10 degrees after each hexagon
+    FD 10        ; Move forward slightly to create a spiral effect
+    MAKE "size :size + 5  ; Gradually increase the size of the hexagons
+  ]
+END
+```
+
+### Explanation:
+- The `hexagon` procedure now takes a parameter `:size`, which allows you to specify the size of the hexagon.
+- The `hexagonalSpiral` procedure draws 36 hexagons in a spiral. After each hexagon:
+  - The turtle turns 10 degrees (`RT 10`) to rotate the hexagon slightly.
+  - The turtle moves forward 10 units (`FD 10`) to spread out the hexagons and create the spiral effect.
+  - The size of the next hexagon is increased by 5 units (`MAKE "size :size + 5`).
+
 ### Summary:
-These are just a few examples of how you can create various patterns with rectangles using the `REPEAT` primitive in MSW Logo. You can adjust the number of repetitions, the size of the rectangles, the angles, and the movement distance to create more complex and interesting patterns. Have fun experimenting with these concepts!
+These are some examples of how you can create patterns with hexagons in MSW Logo using the `REPEAT` primitive. You can create grid patterns, circular patterns, and spirals by adjusting the number of repetitions, angles, and distances between hexagons. You can also play with the size of the hexagons to create more complex and visually interesting designs.
